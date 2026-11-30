@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiaodojd3.github.io/yandex/sitemap.xml
